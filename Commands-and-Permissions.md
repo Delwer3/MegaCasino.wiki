@@ -74,7 +74,7 @@ MegaCasino features clean, intuitive administrative and player commands. Aliases
 
 ## 💵 Cashier & Rewards Commands
 
-### Cashier Desk (`/cajacanje` or `/cashier`)
+### Cashier Desk (`/cashier` or `/cajacanje`)
 * `/cashier open` — Opens the personal payout GUI.
 * `/cashier claimall` — Automatically deposits all multiplied roulette items in inventory.
 * `/cashier create <id>` — Creates an interactive 3D Cashier Desk teller (`casino.cashier.admin`).

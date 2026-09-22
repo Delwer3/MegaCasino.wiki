@@ -11,7 +11,7 @@ The **Cashier Desk** is a dedicated physical bank counter where players exchange
 ### Creating a Cashier Desk
 Stand facing the desired desk counter location and run:
 ```bash
-/cajacanje create main_cashier
+/cashier create main_cashier
 ```
 
 ### Features:

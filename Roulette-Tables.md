@@ -59,5 +59,5 @@ When a player wins spins on the roulette, the item accumulates value stored secu
    /roulette cashout
    ```
    * Deposits the accumulated winnings directly into the player's Vault balance and removes the winning item.
-2. **3D Cashier Desk (`/cajacanje`)**:
+2. **3D Cashier Desk (`/cashier`)**:
    * Players can visit the physical Cashier counter at the casino and click **Claim All** to cash out multiple winning items in one click.
