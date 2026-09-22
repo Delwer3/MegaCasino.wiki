@@ -6,16 +6,10 @@ Here are solutions to the most frequently asked questions and troubleshooting sc
 
 ## ❓ Frequently Asked Questions
 
-### 1. Do players need to install a resource pack or client mod?
-**No.** MegaCasino uses 100% vanilla Minecraft **BlockDisplay**, **ItemDisplay**, and **TextDisplay** entities introduced in modern Minecraft (1.19.4+ / 1.20+). Everything renders natively on any unmodified Minecraft client.
-
-### 2. What happens when a player restarts the server? Do machines duplicate?
-**No.** All display entities in MegaCasino are spawned with `setPersistent(false)` and managed via deterministic in-memory session registries. Upon server reload or restart, old runtime entities are cleanly purged and rebuilt from config without creating phantom or duplicate blocks.
-
-### 3. What if a slot machine is located in a world that loads late (like Multiverse or SuperiorSkyblock)?
+### 1. What if a slot machine is located in a world that loads late (like Multiverse or SuperiorSkyblock)?
 MegaCasino features an automatic **Pending World Listener**. If a machine or ATM is located in a custom world that hasn't loaded yet during boot, MegaCasino holds it in a pending queue and automatically initializes the 3D displays the moment `WorldLoadEvent` triggers!
 
-### 4. Can players cheat or forge casino chips on an anvil?
+### 2. Can players cheat or forge casino chips on an anvil?
 **No.** Every official Casino Chip is tagged with internal cryptographic PDC (PersistentDataContainer) byte metadata. Renaming an item on an anvil does not add this PDC signature, so counterfeit items will be rejected by all machines and ATMs.
 
 ---
